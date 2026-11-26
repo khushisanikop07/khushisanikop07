@@ -23,7 +23,7 @@ I'm an AIML student interested in **Artificial Intelligence, Machine Learning, P
 
 | 📁 Repositories | 🔥 Contributions | 👥 Followers | ⭐ Stars |
 | --------------: | ---------------: | -----------: | ------: |
-|           **10**|           **72** |        **2** |   **0** |
+|           **11**|           **106**|        **2** |   **0** |
 
 ### 📈 My GitHub Activity
 
